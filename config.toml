@@ -1,6 +1,9 @@
-baseURL = "https://algo.minetest.in/"
+baseURL = "https://algo.sudomoon.com/"
 languageCode = "en-us"
 name = "<i class = 'fas fa-tags'></i> Tags"
 title = "smk's Blogs"
-theme = "hugo-theme-learn"
+theme = "hugo-theme-relearn"
 disablePathToLower = true
+ignoreLogs = ['warning-goldmark-raw-html']
+[params]
+  themeVariant = ['zen-light']

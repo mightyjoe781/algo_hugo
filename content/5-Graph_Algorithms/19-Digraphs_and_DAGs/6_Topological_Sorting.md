@@ -13,7 +13,7 @@ Goal of topological sorting is to process the vertices of DAG s.t. every vertex 
 
 **Topological Sort (rearrange)** Given a DAG, rearrange its vertices on a horizontal line such that all the directed edges points from left to right.
 
-![image-20210114225801810](/6_Topological_Sorting.assets/image-20210114225801810.png)
+![image-20210114225801810](./6_Topological_Sorting.assets/image-20210114225801810.png)
 
 `for(i = 0; i < V; i++) tsI[ts[i]] = i;` defines a relabeling in the vertex-indexed vector $tsI$.
 

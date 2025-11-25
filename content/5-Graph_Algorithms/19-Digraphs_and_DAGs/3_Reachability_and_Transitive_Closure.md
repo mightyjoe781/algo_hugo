@@ -9,7 +9,7 @@ weight = 3
 
 **Definition 19.5** *The **transitive closure** of a digraph is a digraph with same vertices but with an edge from s to t in the transitive closure if and only if there is a directed path from s to t in the given digraph.*
 
-![image-20210114114811758](/3_Reachability_and_Transitive_Closure.assets/image-20210114114811758.png)
+![image-20210114114811758](./3_Reachability_and_Transitive_Closure.assets/image-20210114114811758.png)
 
 transitive enclosure (bottom) of a digraph (up).
 

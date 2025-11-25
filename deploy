@@ -1,3 +1,3 @@
 #!/bin/sh
-hugo && rsync -avz --delete public/ smkroot:/var/www/algo/
+hugo && rsync -avz --delete public/ sudoroot:/var/www/algo/
 exit 0
