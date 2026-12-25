@@ -5,4 +5,4 @@ weight = 11
 +++
 
 # Special Purpose Sorting Methods
-{{% children %}}
+{{% pages display="tree" %}}

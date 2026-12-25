@@ -5,4 +5,4 @@ weight = 16
 +++
 
 # External Sorting
-{{% children %}}
+{{% pages display="tree" %}}

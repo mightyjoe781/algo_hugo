@@ -10,4 +10,4 @@ tags = ["dsa"]
 
 # Data Structures
 
-{{% children %}}
+{{% pages display="tree" %}}

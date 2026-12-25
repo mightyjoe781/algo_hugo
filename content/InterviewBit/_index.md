@@ -7,5 +7,5 @@ chapter = true
 
 # Programming
 
-{{% children %}}
+{{% pages display="tree" %}}
 

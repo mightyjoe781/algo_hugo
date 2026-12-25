@@ -5,4 +5,4 @@ weight = 19
 +++
 
 # Digraphs and DAGs
-{{% children %}}
+{{% pages display="tree" %}}

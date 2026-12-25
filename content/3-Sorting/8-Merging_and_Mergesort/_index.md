@@ -5,4 +5,4 @@ weight = 8
 +++
 
 # Merging and Mergesort
-{{% children %}}
+{{% pages display="tree" %}}

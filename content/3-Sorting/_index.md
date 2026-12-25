@@ -10,4 +10,4 @@ tags = ["dsa"]
 
 # Sorting
 
-{{% children %}}
+{{% pages display="tree" %}}

@@ -9,5 +9,5 @@ weight = 13
 
 # Trees
 
-{{% children %}}
+{{% pages display="tree" %}}
 

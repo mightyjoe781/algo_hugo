@@ -5,4 +5,4 @@ weight = 10
 +++
 
 # Radix Sort
-{{% children %}}
+{{% pages display="tree" %}}

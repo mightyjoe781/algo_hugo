@@ -5,4 +5,4 @@ weight = 7
 +++
 
 # Quicksort
-{{% children %}}
+{{% pages display="tree" %}}

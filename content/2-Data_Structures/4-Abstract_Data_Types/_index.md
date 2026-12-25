@@ -4,4 +4,4 @@ chapter = true
 +++
 
 # Abstract Data Structures
-{{% children %}}
+{{% pages display="tree" %}}

@@ -5,4 +5,4 @@ weight = 13
 +++
 
 # Balanced Trees
-{{% children %}}
+{{% pages display="tree" %}}

@@ -9,5 +9,5 @@ weight = 13
 
 # Data Structure with our own library
 
-{{% children %}}
+{{% pages display="tree" %}}
 

@@ -5,4 +5,4 @@ weight = 21
 +++
 
 # Shortest Paths
-{{% children %}}
+{{% pages display="tree" %}}

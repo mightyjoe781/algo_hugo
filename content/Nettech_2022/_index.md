@@ -7,5 +7,5 @@ chapter = true
 
 # Nettech
 
-{{% children %}}
+{{% pages display="tree" %}}
 

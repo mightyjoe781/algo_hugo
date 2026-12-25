@@ -5,4 +5,4 @@ weight = 14
 +++
 
 # Hashing
-{{% children %}}
+{{% pages display="tree" %}}

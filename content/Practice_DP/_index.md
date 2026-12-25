@@ -11,5 +11,5 @@ tags = ["DSA", "practice", "DP"]
 
 # Problems on Dynamic Programming
 
-{{% children %}}
+{{% pages display="tree" %}}
 

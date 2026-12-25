@@ -5,4 +5,4 @@ weight = 18
 +++
 
 # Graph Search
-{{% children %}}
+{{% pages display="tree" %}}

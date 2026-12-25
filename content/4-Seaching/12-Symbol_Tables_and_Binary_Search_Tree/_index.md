@@ -5,4 +5,4 @@ weight = 12
 +++
 
 # Symbol Tables and Binary Search
-{{% children %}}
+{{% pages display="tree" %}}

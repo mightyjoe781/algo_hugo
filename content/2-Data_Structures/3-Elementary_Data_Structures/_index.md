@@ -4,4 +4,4 @@ chapter = true
 +++
 
 # Elementary Data Structures
-{{% children %}}
+{{% pages display="tree" %}}

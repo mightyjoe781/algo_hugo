@@ -9,4 +9,4 @@ tags = ["dsa"]
 +++
 
 # Graph Algorithms
-{{% children %}}
+{{% pages display="tree" %}}

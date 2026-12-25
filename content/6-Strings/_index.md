@@ -9,4 +9,4 @@ tags = ["dsa"]
 +++
 
 # Strings
-{{% children %}}
+{{% pages display="tree" %}}

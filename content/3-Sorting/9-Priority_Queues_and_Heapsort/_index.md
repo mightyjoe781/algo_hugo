@@ -5,4 +5,4 @@ weight = 9
 +++
 
 # Priority Queues and Heapsort
-{{% children %}}
+{{% pages display="tree" %}}

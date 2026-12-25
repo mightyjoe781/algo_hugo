@@ -10,4 +10,4 @@ tags = ["dsa"]
 
 # Fundamentals
 
-{{% children %}}
+{{% pages display="tree" %}}

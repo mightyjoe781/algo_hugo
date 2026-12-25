@@ -5,4 +5,4 @@ weight = 20
 +++
 
 # Minimum Spanning Trees
-{{% children %}}
+{{% pages display="tree" %}}

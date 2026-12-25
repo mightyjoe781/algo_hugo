@@ -7,5 +7,5 @@ chapter = true
 
 # Windows
 
-{{% children %}}
+{{% pages display="tree" %}}
 

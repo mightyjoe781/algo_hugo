@@ -11,5 +11,5 @@ tags = ["DSA", "practice"]
 
 # Problems on Theory
 
-{{% children %}}
+{{% pages display="tree" %}}
 

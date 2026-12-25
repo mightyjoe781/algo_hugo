@@ -9,5 +9,5 @@ weight = 11
 
 # Absolute freeBSD
 
-{{% children %}}
+{{% pages display="tree" %}}
 

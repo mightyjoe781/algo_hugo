@@ -4,4 +4,4 @@ chapter = true
 +++
 
 # Recursion and Trees
-{{% children %}}
+{{% pages display="tree" %}}

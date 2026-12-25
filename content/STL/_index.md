@@ -7,5 +7,5 @@ chapter = true
 
 # STL
 
-{{% children %}}
+{{% pages display="tree" %}}
 

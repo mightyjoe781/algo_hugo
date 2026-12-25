@@ -11,4 +11,4 @@ tags = ["DSA", "practice", "graphs"]
 
 # Problems on Graphs
 
-{{% children %}}
+{{% pages display="tree" %}}

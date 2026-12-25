@@ -9,5 +9,5 @@ weight = 12
 
 # CP3 BOOK
 
-{{% children %}}
+{{% pages display="tree" %}}
 

@@ -5,4 +5,4 @@ weight = 17
 +++
 
 # Graph Properties and Types
-{{% children %}}
+{{% pages display="tree" %}}

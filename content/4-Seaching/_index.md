@@ -9,4 +9,4 @@ tags = ["dsa"]
 +++
 
 # Searching
-{{% children %}}
+{{% pages display="tree" %}}

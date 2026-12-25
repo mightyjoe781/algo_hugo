@@ -9,5 +9,5 @@ tags = ["Setup"]
 
 # Unix
 
-{{% children %}}
+{{% pages display="tree" %}}
 

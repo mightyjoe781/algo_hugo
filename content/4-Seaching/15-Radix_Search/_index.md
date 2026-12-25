@@ -5,4 +5,4 @@ weight = 15
 +++
 
 # Radix Search
-{{% children %}}
+{{% pages display="tree" %}}

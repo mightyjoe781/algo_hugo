@@ -9,5 +9,5 @@ weight = 2
 
 # Graphs
 
-{{% children %}}
+{{% pages display="tree" %}}
 

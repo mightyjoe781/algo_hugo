@@ -6,4 +6,4 @@ weight = 6
 
 # Elementary Sorting Methods
 
-{{% children %}}
+{{% pages display="tree" %}}
